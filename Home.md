@@ -1,14 +1,18 @@
 # Welcome to the ebouchut.github.io wiki!
 
-The blog is mainly a git repository with 2 main branches:
+The blog is mainly a git repository hosted on Github.com.
+It is composed of 2 main branches:
 - **`master`** contains the source pages of the blog
-- **`gh-pages`** is the published version of the blog.
+- **`gh-pages`** contains the published version of the blog.
 
-This repository hosted on github, is configured to automatically deploy the `gh-pages` branch each time someone pushes something to it.
+The repository is configured to automatically deploy the `gh-pages` branch each time someone pushes something to it.
 
-## Configure 
+## Configuration
+
 
 ### Create the public folder
+
+Clone the repository, cd into it.
 
 ```shell
 git checkout master
