@@ -1,24 +1,37 @@
 # Welcome to the ebouchut.github.io wiki!
 
-The blog is mainly a git repository hosted on Github.com.
-It is composed of 2 main branches:
-- **`master`** contains the source pages of the blog
-- **`gh-pages`** contains the published version of the blog.
+This git repository, hosted on Github.com, is composed of 2 main branches:
+- **`master`** contains the source of my blog (https://EricBouchut.com)
+- **`gh-pages`** contains the published version of my blog.
 
-The repository is configured to automatically deploy the `gh-pages` branch each time someone pushes something to it.
+`master`branch (source version) → `hugo` → `gh-pages` branch (published version)
 
+It is configured to automatically deploy the `gh-pages` branch to the Github servers each time someone pushes something to it.
+I use [Hugo](https://gohugo.io) to generate my blog. It is a fast CLI blogging engine.
+ 
 ## Configuration
 
+### Clone
+
+```shell
+git clone git@github.com:ebouchut/ebouchut.github.io.git
+cd ebouchut/github.io
+```
 
 ### Create the public folder
 
-Clone the repository, cd into it.
-
 ```shell
 git checkout master
-# make sure no public folder is present or remove it if so
+
+# make sure no `public` folder is present or else remove it
+
 git worktree add public gh-pages
 ```
+I use the `worktree` git subcommand here, to create the `public` folder.
+Git populates it with the content of the `gh-pages` as if we cloned the repository inside then checked out the `gh-pages`branches.
+
+The benefit here is to have the `publish` folder that contains a cloned version of the repository with the target branch `gh-pages` ready.
+Once I generate the published version of the blog using `hugo` I then only need to cd into `publish` commit the changes and push the `gh-pages` branch to github. Github then automatically notices a push occurred and replicates the published site on its servers.
 
 ## Use
 
@@ -38,4 +51,4 @@ git checkout master
 hugo
 ```
 
-This will publish the blog in the `publish` folder.
+This writes the published version of the blog in the `publish` folder.
