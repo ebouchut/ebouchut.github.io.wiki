@@ -11,6 +11,7 @@ This repository hosted on github, is configured to automatically deploy the `gh-
 ### Create the public folder
 
 ```shell
+git checkout master
 # make sure no public folder is present or remove it if so
 git worktree add public gh-pages
 ```
@@ -19,7 +20,8 @@ git worktree add public gh-pages
 
 ### Preview the blog
 
-```
+```shell
+git checkout master
 hugo serve
 ```
 
@@ -27,7 +29,7 @@ You can view the blog locally at http://localhost:1313/
 
 ### Publish the Blog
 
-```
+```shell
 git checkout master
 hugo
 ```
