@@ -1,4 +1,4 @@
-# Welcome to the ebouchut.github.io wiki!
+# Welcome to my Blog!
 
 This git repository, hosted on Github.com, is composed of 2 main branches:
 - **`master`** contains the source of my blog (https://EricBouchut.com)
@@ -42,7 +42,7 @@ Git populates it with the content of the `gh-pages` as if we cloned the reposito
 The benefit here is to have the `publish` folder handy with a cloned version of the repository with the target branch `gh-pages` checked out.
 Once I generate the published version of the blog using `hugo` I then only need to cd into `publish` commit the changes and push the `gh-pages` branch to github. Github then automatically notices a push occurred and replicates the published site on its servers.
 
-## Use
+## Usage
 
 ### Preview the blog
 
@@ -51,7 +51,8 @@ git checkout master
 hugo serve
 ```
 
-You can then view the blog locally at http://localhost:1313/
+You can then view the blog locally at http://localhost:1313/  
+The changes are updated live.
 
 ### Publish the Blog
 
