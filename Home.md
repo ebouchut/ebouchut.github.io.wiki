@@ -20,6 +20,8 @@ cd ebouchut/github.io
 
 ### Create the public folder
 
+This needs to be done once after the clone (or if you remove the publish worktree).
+
 ```shell
 git checkout master
 
@@ -27,6 +29,7 @@ git checkout master
 
 git worktree add public gh-pages
 ```
+
 I use the `worktree` git subcommand here, to create the `public` folder.
 Git populates it with the content of the `gh-pages` as if we cloned the repository inside then checked out the `gh-pages`branches.
 
