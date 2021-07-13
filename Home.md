@@ -4,10 +4,16 @@ This git repository, hosted on Github.com, is composed of 2 main branches:
 - **`master`** contains the source of my blog (https://EricBouchut.com)
 - **`gh-pages`** contains the published version of my blog.
 
-`master`branch (source version) → `hugo` → `gh-pages` branch (published version)
-
-It is configured to automatically deploy the `gh-pages` branch to the Github servers each time someone pushes something to it.
+The **publishing process:** consists of using Hugo to transform the source into the published version:  
+`master`branch (source version) → `hugo` → `gh-pages` branch (published version)  
 I use [Hugo](https://gohugo.io) to generate my blog. It is a fast CLI blogging engine.
+
+The **deployment process** consists of:
+- committing the changes of the published version to the the `gh-pages`branch
+- pushing the `gh-pages` branch to the repository on Github
+
+`gh-pages` branch (published version) → Push changes to Github  
+Github notices I pushed to the `gh-pages` branch and automatically replicates it to its Web servers.
  
 ## Configuration
 
