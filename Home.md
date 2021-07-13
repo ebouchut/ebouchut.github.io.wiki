@@ -25,7 +25,7 @@ git checkout master
 hugo serve
 ```
 
-You can view the blog locally at http://localhost:1313/
+You can then view the blog locally at http://localhost:1313/
 
 ### Publish the Blog
 
