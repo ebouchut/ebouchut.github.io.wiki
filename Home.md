@@ -59,5 +59,7 @@ cd public
 # => Note that in public/ and only in this folder the current branch is `gh-pages` due to worktree magic
 git add .
 git commit -m "Published at YYYY-MM-DD" -m "Additional description if needed"
+
+cd ..
 ```
 
