@@ -1,0 +1,35 @@
+# Welcome to the ebouchut.github.io wiki!
+
+The blog is mainly a git repository with 2 main branches:
+- **`master`** contains the source pages of the blog
+- **`gh-pages`** is the published version of the blog.
+
+This repository hosted on github, is configured to automatically deploy the `gh-pages` branch each time someone pushes something to it.
+
+## Configure 
+
+### Create the public folder
+
+```shell
+# make sure no public folder is present or remove it if so
+git worktree add public gh-pages
+```
+
+## Use
+
+### Preview the blog
+
+```
+hugo serve
+```
+
+You can view the blog locally at http://localhost:1313/
+
+### Publish the Blog
+
+```
+git checkout master
+hugo
+```
+
+This will publish the blog in the `publish` folder.
