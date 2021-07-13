@@ -33,7 +33,7 @@ git worktree add public gh-pages
 I use the `worktree` git subcommand here, to create the `public` folder.
 Git populates it with the content of the `gh-pages` as if we cloned the repository inside then checked out the `gh-pages`branches.
 
-The benefit here is to have the `publish` folder that contains a cloned version of the repository with the target branch `gh-pages` ready.
+The benefit here is to have the `publish` folder handy with a cloned version of the repository with the target branch `gh-pages` checked out.
 Once I generate the published version of the blog using `hugo` I then only need to cd into `publish` commit the changes and push the `gh-pages` branch to github. Github then automatically notices a push occurred and replicates the published site on its servers.
 
 ## Use
@@ -51,7 +51,13 @@ You can then view the blog locally at http://localhost:1313/
 
 ```shell
 git checkout master
+
+# => Write the published version of the blog in the `publish` folder.
 hugo
+
+cd public
+# => Note that in public/ and only in this folder the current branch is `gh-pages` due to worktree magic
+git add .
+git commit -m "Published at YYYY-MM-DD" -m "Additional description if needed"
 ```
 
-This writes the published version of the blog in the `publish` folder.
